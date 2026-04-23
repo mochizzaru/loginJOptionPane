@@ -26,7 +26,7 @@ public class LoginJOptionPane {
         } else {
             JOptionPane.showMessageDialog(null, "Login ou senha inválidos.");
 
-        }
+        } 
 
     }
 
